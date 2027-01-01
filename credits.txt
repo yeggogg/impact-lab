@@ -1,0 +1,27 @@
+# 天倾 · Impact Lab
+
+## 数据与致谢
+
+- 地表颜色，NASA Earth Observatory，Reto Stöckli，Blue Marble Next Generation with Topography，2004 年 7 月合成。原始 [21,600 × 10,800 JPG](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography/july/world.topo.200407.3x21600x10800.jpg)，项目用 8,192 × 4,096 纹理。[项目页](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/)
+- 地形辅助数据，NASA Earth Observatory，[Topography and Bathymetry Maps](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/topography-bathymetry-maps/)，使用 GEBCO 地形数据辅助海陆着色。[5,400 × 2,700 JPG](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/topography/gebco_08_rev_elev_5400x2700.jpg)
+- 云层，NASA Goddard Space Flight Center，Reto Stöckli / MODIS，Blue Marble 2002。[合成说明](https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/) · [NASA 原始云图](https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_8192.tif) · [实际下载的同一 TIFF 镜像与校验信息](https://github.com/voltura/voltura-worlds/blob/main/assets/orbit/ATTRIBUTION.md)。项目使用 8,192 × 4,096 灰度 PNG。
+- 夜间灯光，NASA Earth Observatory，Joshua Stevens，使用 Miguel Román / NASA GSFC 的 Suomi NPP VIIRS 数据。[Black Marble 2016](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/) · [13,500 × 6,750 JPG](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg)。游戏根据亮度进行二次着色。
+- 星空，NASA's Scientific Visualization Studio，Ernie Wright，[Deep Star Maps 2020](https://svs.gsfc.nasa.gov/4851/)，Hipparcos、Tycho 与 Gaia 等星表。使用 4K celestial coordinates OpenEXR，星空朝向与曝光按镜头调整。
+- 天体、山地和观测站由本项目的 Blender 脚本生成。所有粒子、着色器和环境音效为本项目制作。界面调用本机中文系统字体。
+
+上述数据供应方未参与制作或背书。本作品仅作模拟演示。
+
+## 模型背景
+
+- [Collins, Melosh & Marcus (2005), Earth Impact Effects Program](https://spiral.imperial.ac.uk/entities/publication/1ba449a0-eff6-475c-abaf-9c50b38401a0)，用于了解撞击参数和环境作用分类。本原型没有复刻论文中的灾害计算程序。
+- [NASA Science, Moon Formation](https://science.nasa.gov/moon/formation/)，用于理解巨型碰撞与熔融物、抛射物的表现。游戏没有复现任何研究模拟结果。
+
+## 引擎
+
+Godot Engine 4.8, © 2014–present Godot Engine contributors, © 2007–2014 Juan Linietsky, Ariel Manzur. [Godot Engine MIT License](https://godotengine.org/license/) · [Third-party notices](https://github.com/godotengine/godot/blob/4.8-stable/COPYRIGHT.txt)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
